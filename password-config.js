@@ -1,1 +1,1 @@
-window.DNS_PAGE_PASSWORD = "LOCKETGOLDPTP";
+window.DNS_PAGE_PASSWORD = "LocketGoldPTP";
